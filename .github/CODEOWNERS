@@ -23,6 +23,7 @@
 /generative-ai/gemini/function-calling                                                                                           @GoogleCloudPlatform/generative-ai-devrel @koverholt
 /generative-ai/gemini/getting-started                                                                                            @GoogleCloudPlatform/generative-ai-devrel @gericdong @polong-lin
 /generative-ai/gemini/grounding                                                                                                  @GoogleCloudPlatform/generative-ai-devrel @holtskinner
+/generative-ai/gemini/mcp/certified_bigquery_mcp.ipynb                                                                           @GoogleCloudPlatform/generative-ai-devrel @RiturajSingh2004
 /generative-ai/gemini/mcp/intro_to_mcp.ipynb                                                                                     @GoogleCloudPlatform/generative-ai-devrel @wadave
 /generative-ai/gemini/model-optimizer/intro_model_optimizer.ipynb                                                                @GoogleCloudPlatform/generative-ai-devrel @nardosalemu
 /generative-ai/gemini/multimodal-dataset                                                                                         @GoogleCloudPlatform/generative-ai-devrel @fthoele @cleop-google @diskontinuum
